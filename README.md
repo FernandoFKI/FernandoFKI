@@ -8,7 +8,7 @@
 
 Sou desenvolvedor web e moro em Barueri, SP. Gosto de cuidar do projeto inteiro, da interface até o banco de dados. Quase tudo que faço é em JavaScript, com Node no servidor e React quando a tela pede mais.
 
-De junho de 2025 a maio de 2026 fui estagiário na SpLink, uma empresa de internet. Trabalhei no suporte remoto por telefone, no financeiro e em parte do comercial, com renovação de fidelidade. Foram mais de 10 mil atendimentos.
+De junho de 2025 a maio de 2026 fui estagiário na SpLink, uma empresa de internet. Trabalhei no suporte remoto por chat, no financeiro e em parte do comercial, com renovação de fidelidade. Foram mais de 10 mil atendimentos.
 
 <!-- Se quiser deixar claro que está procurando vaga, tira o comentário da linha abaixo:
 Estou aberto a estágio e a freelas de sites.
