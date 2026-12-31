@@ -80,15 +80,9 @@ Transforma um celular Android em Stream Deck do PC, com botões para abrir jogos
 
 [Ver o código](https://github.com/FernandoFKI/deck)
 
-### Jarvis
-
-Assistente de voz para o PC, feito em Node. Mexe no volume, na música, em programas e sites, mostra o resultado na tela e, com uma chave da API da Anthropic, também conversa.
-
-<sub>Node.js · Express · Web Speech API · API da Anthropic</sub>
-
 ### Nevora
 
-Negócio que estou montando com dois sócios. Por enquanto a gente faz sites para pequenos negócios da região; a ideia mais pra frente é virar um marketplace de serviços digitais. O site ainda está em construção e o código fica num repositório privado, assim como o do Jarvis.
+Negócio que estou montando com dois sócios. Por enquanto a gente faz sites para pequenos negócios da região; a ideia mais pra frente é virar um marketplace de serviços digitais. O site ainda está em construção e o código fica num repositório privado.
 
 <!-- Quando o repositório de um projeto ficar público, coloca "· [Ver o código](https://github.com/FernandoFKI/NOME)" na linha do link dele. -->
 [codigo-naruto-wiki]: https://github.com/FernandoFKI/naruto-wiki
