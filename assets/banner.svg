@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="t d">
+<title id="t">João Fernando</title>
+<desc id="d">desenvolvedor web · Barueri, SP. Ilustração de mar com ondas, sol baixo no horizonte e faixa de areia.</desc>
+<style>
+.ct{stop-color:#d9eef2}.cm{stop-color:#eef6f1}.cb{stop-color:#fbe3c4}
+.ab{stop-color:#f7c27e}.ab0{stop-color:#f7c27e;stop-opacity:0}
+.astro{fill:#f0a24f}.ref{fill:#fff1d6}
+.m1{fill:#3a9fae}.m2{fill:#1f7f93}.m3{fill:#0f5a73}.m4{fill:#0b3d5c}
+.esp{stroke:#ffffff}.areia{fill:#ead3a4}.areia2{fill:#d9bd86}
+.nome{fill:#072538}.linha{fill:#0b4a5e}
+@media (prefers-color-scheme: dark){
+.ct{stop-color:#04121d}.cm{stop-color:#082338}.cb{stop-color:#12405a}
+.ab{stop-color:#8fb8c4}.ab0{stop-color:#8fb8c4;stop-opacity:0}
+.astro{fill:#f2ead6}.ref{fill:#e7efe9}
+.m1{fill:#145a72}.m2{fill:#0e4760}.m3{fill:#0a364c}.m4{fill:#072538}
+.esp{stroke:#9fe3dc}.areia{fill:#a08f6d}.areia2{fill:#7f7056}
+.nome{fill:#eef8f6}.linha{fill:#9fd8d3}}
+.esp{fill:none;stroke-linecap:round}
+.txt{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,"Helvetica Neue",Arial,sans-serif}
+.w1{animation:vai 26s linear infinite}
+.w2{animation:vai 19s linear infinite reverse}
+.w4{animation:vai 30s linear infinite reverse}
+.f0{animation:brilho 4s ease-in-out infinite}
+.f1{animation:brilho 5s ease-in-out infinite 1s}
+.f2{animation:brilho 6s ease-in-out infinite 2s}
+.est{animation:brilho 7s ease-in-out infinite}
+.beira{stroke-dasharray:60 90;animation:espuma 12s linear infinite}
+@keyframes vai{to{transform:translateX(-600px)}}
+@keyframes brilho{0%,100%{opacity:.85}50%{opacity:.35}}
+@keyframes espuma{to{stroke-dashoffset:-300}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" class="ct"/><stop offset=".55" class="cm"/><stop offset="1" class="cb"/>
+</linearGradient>
+<radialGradient id="halo"><stop offset="0" class="ab"/><stop offset="1" class="ab0"/></radialGradient>
+<clipPath id="ceuRecorte"><rect width="1200" height="216"/></clipPath>
+</defs>
+<rect width="1200" height="216" fill="url(#ceu)"/>
+
+<g clip-path="url(#ceuRecorte)">
+<circle cx="930" cy="196" r="119.60000000000001" fill="url(#halo)" opacity=".55"/>
+<circle class="astro" cx="930" cy="196" r="46"/>
+</g>
+<rect class="m1" y="214" width="1200" height="146"/>
+<rect class="ref f0" x="870" y="222" width="120" height="4" rx="2"/><rect class="ref f1" x="884" y="231" width="92" height="4" rx="2"/><rect class="ref f2" x="895" y="240" width="70" height="3" rx="1.5"/><rect class="ref f0" x="903" y="249" width="54" height="3" rx="1.5"/><rect class="ref f1" x="911" y="258" width="38" height="3" rx="1.5"/><rect class="ref f2" x="917" y="267" width="26" height="2" rx="1"/>
+<g class="w1"><path class="m2" d="M0 258 Q150 249 300 258 T600 258 T900 258 T1200 258 T1500 258 T1800 258 V360 H0Z"/><path class="esp" stroke-width="1.5" opacity=".25" d="M0 258 Q150 249 300 258 T600 258 T900 258 T1200 258 T1500 258 T1800 258"/></g>
+<g class="w2"><path class="m3" d="M0 286 Q100 275 200 286 T400 286 T600 286 T800 286 T1000 286 T1200 286 T1400 286 T1600 286 T1800 286 V360 H0Z"/><path class="esp" stroke-width="2" opacity=".3" d="M0 286 Q100 275 200 286 T400 286 T600 286 T800 286 T1000 286 T1200 286 T1400 286 T1600 286 T1800 286"/></g>
+<g class="w4"><path class="m4" d="M0 314 Q75 304 150 314 T300 314 T450 314 T600 314 T750 314 T900 314 T1050 314 T1200 314 T1350 314 T1500 314 T1650 314 T1800 314 V360 H0Z"/><path class="esp" stroke-width="2" opacity=".35" d="M0 314 Q75 304 150 314 T300 314 T450 314 T600 314 T750 314 T900 314 T1050 314 T1200 314 T1350 314 T1500 314 T1650 314 T1800 314"/></g>
+<path class="areia2" d="M0 334 C220 316 420 330 640 322 S1040 308 1200 324 V360 H0Z"/>
+<path class="areia" d="M0 342 C240 326 460 340 680 332 S1060 318 1200 334 V360 H0Z"/>
+<path class="esp" stroke-width="4" opacity=".75" d="M0 334 C220 316 420 330 640 322 S1040 308 1200 324"/>
+<path class="esp beira" stroke-width="2" opacity=".45" d="M0 329 C220 311 420 325 640 317 S1040 303 1200 319"/>
+<text class="txt nome" x="64" y="124" font-size="72" font-weight="700" letter-spacing="-1">João Fernando</text>
+<text class="txt linha" x="68" y="170" font-size="30" font-weight="500">desenvolvedor web · Barueri, SP</text>
+</svg>
