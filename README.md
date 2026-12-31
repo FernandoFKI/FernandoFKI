@@ -52,7 +52,7 @@ Um globo 3D para explorar o futebol pelo mapa, com ligas de vários países. Os 
 
 <sub>React · React Three Fiber · Express · MySQL (TiDB) · Socket.IO</sub>
 
-[Abrir a demo](https://planet-football.onrender.com)
+[Abrir a demo](https://planet-football.onrender.com) · [Ver o código](https://github.com/FernandoFKI/planet-football)
 
 > A demo fica no plano gratuito do Render, que desliga o site depois de 15 minutos sem visita. Se demorar para abrir, é ele acordando.
 
@@ -70,11 +70,15 @@ Cardápio online com pedidos para restaurante. A API é REST, em Node com Expres
 
 <sub>Node.js · Express · React · Tailwind CSS</sub>
 
+[Ver o código](https://github.com/FernandoFKI/pede-ai)
+
 ### Deck
 
 Transforma um celular Android em Stream Deck do PC, com botões para abrir jogos, mutar a call e mexer no volume. O celular roda um PWA que conversa com um agente em Node no computador. O pareamento é por QR code, os comandos são assinados com HMAC e tem um modo HTTPS para usar dentro da rede de casa.
 
 <sub>PWA · Node.js · HMAC · HTTPS local</sub>
+
+[Ver o código](https://github.com/FernandoFKI/deck)
 
 ### Jarvis
 
@@ -84,7 +88,7 @@ Assistente de voz para o PC, feito em Node. Mexe no volume, na música, em progr
 
 ### Nevora
 
-Negócio que estou montando com dois sócios. Por enquanto a gente faz sites para pequenos negócios da região; a ideia mais pra frente é virar um marketplace de serviços digitais. O site ainda está em construção e o código fica num repositório privado.
+Negócio que estou montando com dois sócios. Por enquanto a gente faz sites para pequenos negócios da região; a ideia mais pra frente é virar um marketplace de serviços digitais. O site ainda está em construção e o código fica num repositório privado, assim como o do Jarvis.
 
 <!-- Quando o repositório de um projeto ficar público, coloca "· [Ver o código](https://github.com/FernandoFKI/NOME)" na linha do link dele. -->
 [codigo-naruto-wiki]: https://github.com/FernandoFKI/naruto-wiki
