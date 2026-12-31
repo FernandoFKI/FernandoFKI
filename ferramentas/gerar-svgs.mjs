@@ -116,7 +116,7 @@ function banner(estilo) {
 <rect width="${L}" height="${HORIZONTE + 2}" fill="url(#ceu)"/>
 ${estrelas}
 <g clip-path="url(#ceuRecorte)">
-<circle cx="${ax}" cy="${ay}" r="${ar * 2.6}" fill="url(#halo)" opacity=".55"/>
+<circle cx="${ax}" cy="${ay}" r="${+(ar * 2.6).toFixed(1)}" fill="url(#halo)" opacity=".55"/>
 <circle class="astro" cx="${ax}" cy="${ay}" r="${ar}"/>
 </g>
 <rect class="m1" y="${HORIZONTE}" width="${L}" height="${A - HORIZONTE}"/>
@@ -129,7 +129,7 @@ ${faixas}
 <path class="esp" stroke-width="4" opacity=".75" d="M0 ${A - 26} C220 ${A - 44} 420 ${A - 30} 640 ${A - 38} S1040 ${A - 52} ${L} ${A - 36}"/>
 <path class="esp beira" stroke-width="2" opacity=".45" d="M0 ${A - 31} C220 ${A - 49} 420 ${A - 35} 640 ${A - 43} S1040 ${A - 57} ${L} ${A - 41}"/>
 <text class="txt nome" x="64" y="124" font-size="72" font-weight="700" letter-spacing="-1">${NOME}</text>
-<text class="txt linha" x="68" y="170" font-size="30" font-weight="500">${LINHA}</text>
+<text class="txt linha" x="68" y="174" font-size="36" font-weight="500">${LINHA}</text>
 </svg>
 `;
 }

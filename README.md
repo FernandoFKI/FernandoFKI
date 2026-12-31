@@ -22,7 +22,7 @@ Estou aberto a estágio e a freelas de sites.
 
 Fora do curso, o que mais tenho praticado é 3D no navegador, com Three.js e React Three Fiber, e integração de sites com IA.
 
-<img src="assets/onda.svg" width="100%" alt="divisor em forma de onda">
+<img src="assets/onda.svg" width="100%" alt="">
 
 ## Com o que eu trabalho
 
@@ -42,7 +42,7 @@ IA
 
 <img alt="API da Anthropic" src="https://img.shields.io/badge/API_da_Anthropic-E9D3A6?style=flat-square&logo=anthropic&logoColor=072538">
 
-<img src="assets/onda.svg" width="100%" alt="divisor em forma de onda">
+<img src="assets/onda.svg" width="100%" alt="">
 
 ## Projetos
 
@@ -74,7 +74,7 @@ Cardápio online com pedidos para restaurante. A API é REST, em Node com Expres
 
 ### Deck
 
-Transforma um celular Android em Stream Deck do PC, com botões para abrir jogos, mutar a call e mexer no volume. O celular roda um PWA que conversa com um agente em Node no computador. O pareamento usa HMAC e a conexão é HTTPS dentro da rede local.
+Transforma um celular Android em Stream Deck do PC, com botões para abrir jogos, mutar a call e mexer no volume. O celular roda um PWA que conversa com um agente em Node no computador. O pareamento é por QR code, os comandos são assinados com HMAC e tem um modo HTTPS para usar dentro da rede de casa.
 
 <sub>PWA · Node.js · HMAC · HTTPS local</sub>
 
@@ -82,24 +82,25 @@ Transforma um celular Android em Stream Deck do PC, com botões para abrir jogos
 
 ### Jarvis
 
-Assistente de voz para o PC, feito em Node. Ele roda comandos no próprio computador, mostra o resultado na tela e conversa usando IA.
+Assistente de voz para o PC, feito em Node. Mexe no volume, na música, em programas e sites, mostra o resultado na tela e, com uma chave da API da Anthropic, também conversa.
 
-<sub>Node.js · comandos por voz · IA</sub>
+<sub>Node.js · Express · Web Speech API · API da Anthropic</sub>
 
 [Ver o código][codigo-jarvis]
 
 ### Nevora
 
-Marketplace de serviços digitais que estou montando com dois sócios, para ligar clientes a profissionais freelancers. Ainda está em desenvolvimento e o código fica num repositório privado.
+Negócio que estou montando com dois sócios. Por enquanto a gente faz sites para pequenos negócios da região; a ideia mais pra frente é virar um marketplace de serviços digitais. O site ainda está em construção e o código fica num repositório privado.
 
-<!-- conferir nome do repo: troque o final de cada link abaixo pelo nome certo do repositório -->
+<!-- Links do código: naruto-wiki já existe no GitHub. planet-football, pede-ai, deck e jarvis ainda não foram publicados:
+     confira o nome de cada repositório quando subir e troque o final do link se for diferente. -->
 [codigo-planet-football]: https://github.com/FernandoFKI/planet-football
 [codigo-naruto-wiki]: https://github.com/FernandoFKI/naruto-wiki
 [codigo-pede-ai]: https://github.com/FernandoFKI/pede-ai
 [codigo-deck]: https://github.com/FernandoFKI/deck
 [codigo-jarvis]: https://github.com/FernandoFKI/jarvis
 
-<img src="assets/onda.svg" width="100%" alt="divisor em forma de onda">
+<img src="assets/onda.svg" width="100%" alt="">
 
 ## Como falar comigo
 
